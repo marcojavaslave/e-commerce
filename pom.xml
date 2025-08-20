@@ -11,6 +11,7 @@
 	<groupId>com.demoapps</groupId>
 	<artifactId>e-commerce</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
 	<name>e-commerce</name>
 	<description>e-commerce demo to learn</description>
 	<url/>
@@ -20,6 +21,15 @@
 	<developers>
 		<developer/>
 	</developers>
+	<modules>
+		<module>auth-user</module>
+		<module>product</module>
+		<module>inventory</module>
+		<module>order</module>
+		<module>payment</module>
+		<module>inventory</module>
+		<module>infra-feign</module>
+	</modules>
 	<scm>
 		<connection/>
 		<developerConnection/>

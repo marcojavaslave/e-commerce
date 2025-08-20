@@ -1,0 +1,82 @@
+-- POST  
+
+  {
+    "userProfileId": 1,
+    "title": "Post di Test 1",
+    "body": "Contenuto del primo post di prova.",
+    "categoryId": 10,
+    "statusCode": 0,
+    "slug": "post-test-1"
+  },
+  {
+    "userProfileId": 2,
+    "title": "Post di Test 2",
+    "body": "Contenuto del secondo post di prova.",
+    "categoryId": 20,
+    "statusCode": 1,
+    "slug": "post-test-2"
+  },
+  {
+    "userProfileId": 3,
+    "title": "Post di Test 3",
+    "body": "Contenuto del terzo post di prova.",
+    "categoryId": 30,
+    "statusCode": 0,
+    "slug": "post-test-3"
+  },
+  {
+    "userProfileId": 1,
+    "title": "Post di Test 4",
+    "body": "Contenuto del quarto post di prova.",
+    "categoryId": 10,
+    "statusCode": 1,
+    "slug": "post-test-4"
+  },
+  {
+    "userProfileId": 2,
+    "title": "Post di Test 5",
+    "body": "Contenuto del quinto post di prova.",
+    "categoryId": 20,
+    "statusCode": 0,
+    "slug": "post-test-5"
+  },
+  {
+    "userProfileId": 3,
+    "title": "Post di Test 6",
+    "body": "Contenuto del sesto post di prova.",
+    "categoryId": 30,
+    "statusCode": 1,
+    "slug": "post-test-6"
+  },
+  {
+    "userProfileId": 1,
+    "title": "Post di Test 7",
+    "body": "Contenuto del settimo post di prova.",
+    "categoryId": 10,
+    "statusCode": 0,
+    "slug": "post-test-7"
+  },
+  {
+    "userProfileId": 2,
+    "title": "Post di Test 8",
+    "body": "Contenuto dell’ottavo post di prova.",
+    "categoryId": 20,
+    "statusCode": 1,
+    "slug": "post-test-8"
+  },
+  {
+    "userProfileId": 3,
+    "title": "Post di Test 9",
+    "body": "Contenuto del nono post di prova.",
+    "categoryId": 30,
+    "statusCode": 0,
+    "slug": "post-test-9"
+  },
+  {
+    "userProfileId": 1,
+    "title": "Post di Test 10",
+    "body": "Contenuto del decimo post di prova.",
+    "categoryId": 10,
+    "statusCode": 1,
+    "slug": "post-test-10"
+  }
